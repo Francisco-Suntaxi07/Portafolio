@@ -63,7 +63,6 @@ Flutter · Dart · Firebase · Google Maps API · Riverpod
 - Preparado para futuras integraciones de pago.
 
 **📸 Capturas:**
-![CampoMesa Demo](assets/Campomesa/cm_11.png)
 <div align="center">
   <img src="assets/Campomesa/campomesa_app.gif" width="300"/>
 </div>
